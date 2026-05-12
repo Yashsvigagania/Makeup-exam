@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import  { useState } from 'react';
 
 function ParticipantForm({ addParticipant, events }) {
   const [name, setName] = useState('');

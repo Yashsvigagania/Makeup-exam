@@ -1,4 +1,4 @@
-import React from 'react';
+import 'react';
 import EventForm from '../components/EventForm';
 import EventList from '../components/EventList';
 

@@ -1,4 +1,4 @@
-import React from 'react';
+import 'react';
 import ParticipantForm from '../components/ParticipantForm';
 import ParticipantList from '../components/ParticipantList';
 

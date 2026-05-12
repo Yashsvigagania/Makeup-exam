@@ -1,4 +1,4 @@
-import React from 'react';
+import 'react';
 
 function EventList({ events, deleteEvent, markCompleted }) {
   return (

@@ -1,4 +1,4 @@
-import React from 'react';
+import 'react';
 function Dashboard({ events, participants }) {
   const totalEvents = events.length;
   const upcomingEvents = events.filter(
